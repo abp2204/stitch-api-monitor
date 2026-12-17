@@ -70,3 +70,10 @@ go test ./catalog -run TestCatalogRegeneratePinnedOriginals -count=1 -v
 ```
 
 The three trace examples document static migration evidence. They make no claim about production failures, customer adoption, or coverage across all Stripe operations.
+
+## Next improvements
+
+- **More providers.** Pin specifications for Twilio, Shopify and GitHub and run the same caller matching against their deprecations.
+- **Broader language support.** Extend the matcher from JavaScript and TypeScript to Python and Go callers in the public module, not just the captured full-service results.
+- **Pull request comments.** Post a finding on the exact line in a pull request when a change introduces a call to a deprecated operation.
+- **Changelog watching.** Detect a new provider release, diff the pinned specification, and open findings without a manual catalog update.
